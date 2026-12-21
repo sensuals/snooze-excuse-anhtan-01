@@ -1,8 +1,8 @@
 import os
 
 EXCUSE = (
-    "Five more minutes, please: my left leg is still asleep "
-    "and I refuse to start the day outnumbered."
+    "Five more minutes, alarm: your own snooze button offers nine, "
+    "so five is me giving you a four-minute discount."
 )
 
 
